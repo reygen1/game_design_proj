@@ -1,1 +1,6 @@
-# game_design_proj
+# game\_design\_proj
+
+
+
+Axmadeyev Kamil
+
